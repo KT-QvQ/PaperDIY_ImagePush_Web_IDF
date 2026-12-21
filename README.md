@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 # PaperDIY Image Push Web Demo - ESP-IDF 5.5.4
 
 Project repository: [KT-QvQ/PaperDIY_ImagePush_Web_IDF](https://github.com/KT-QvQ/PaperDIY_ImagePush_Web_IDF)
